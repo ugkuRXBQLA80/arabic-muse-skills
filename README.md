@@ -1,5 +1,7 @@
 # مهارات Muse بالعربية
 
+[English](README.en.md)
+
 مجموعة مهارات عربية مفتوحة المصدر لوكلاء الذكاء الاصطناعي، مكتوبة من الصفر لتساعد النماذج على التعامل مع اللغة العربية باحتراف: تعريب الألعاب، كتابة المحتوى، مراجعة النصوص واتجاه RTL، التلخيص، وإدارة المهام.
 
 كل مهارة ملف `SKILL.md` مستقل بصيغة واضحة: وصف يحدد متى تُستخدم المهارة، خطوات عمل، قواعد جودة، وأمثلة عملية. صُممت المهارات لتكون قابلة للنسخ إلى أي بيئة تدعم مهارات الوكلاء بصيغة Markdown.
@@ -19,7 +21,7 @@
 انسخ مجلد المهارة التي تحتاجها إلى مجلد المهارات في بيئتك:
 
 ```bash
-git clone https://github.com/<username>/arabic-muse-skills.git
+git clone https://github.com/ugkuRXBQLA80/arabic-muse-skills.git
 cp -r arabic-muse-skills/skills/arabic-game-localization ~/.muse/skills/
 ```
 
