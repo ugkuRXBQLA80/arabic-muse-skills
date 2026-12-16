@@ -1,0 +1,14 @@
+# ملفات نظام التشغيل
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ملفات المحررات
+.vscode/
+.idea/
+*.swp
+*~
+
+# ملفات مؤقتة
+*.tmp
+*.log
